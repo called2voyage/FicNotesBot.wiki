@@ -21,6 +21,8 @@ FicNotesBot was intended to be used with The Ficiverse server on Discord, associ
 
 `!ficnotesbot add note [note_text] > [element] > [story]` - Adds a note (using the given text) to a story element or plot point by given name/index, in the given story
 
+`!ficnotesbot list stories` - Lists all the user's stories
+
 The bot should soon be expanded with additional commands for recalling stored notes.
 
 It uses Django to store the user's notes in a server-side sqlite database. Django provides a convenient way for encoding the data models, and the flexibility to expand the feature set to include many ways of processing and retrieving the data.
