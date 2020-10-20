@@ -27,7 +27,7 @@ FicNotesBot was intended to be used with The Ficiverse server on Discord, associ
 
 `!ficnotesbot list plotpoints in [story]` - Lists all the plot points in the given story
 
-`!ficnotesbot list notes for [element] > [story]` Lists all the notes for a given element in a given story
+`!ficnotesbot list notes for [element] > [story]` - Lists all the notes for a given element in a given story
 
 The bot should soon be expanded with additional commands for updating/removing items.
 
